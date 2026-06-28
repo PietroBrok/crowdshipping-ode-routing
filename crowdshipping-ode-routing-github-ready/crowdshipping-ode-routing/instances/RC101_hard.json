@@ -1,0 +1,581 @@
+{
+  "vehicle": {
+    "number": 3,
+    "capacity": 32
+  },
+  "ode_activation_cost": 5.0,
+  "customers": [
+    {
+      "id": 0,
+      "x": 40,
+      "y": 50,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0
+    },
+    {
+      "id": 1,
+      "x": 25,
+      "y": 85,
+      "demand": 1,
+      "ready_time": 40,
+      "due_time": 230,
+      "service_time": 0
+    },
+    {
+      "id": 2,
+      "x": 22,
+      "y": 75,
+      "demand": 1,
+      "ready_time": 40,
+      "due_time": 230,
+      "service_time": 0
+    },
+    {
+      "id": 3,
+      "x": 22,
+      "y": 85,
+      "demand": 1,
+      "ready_time": 50,
+      "due_time": 240,
+      "service_time": 0
+    },
+    {
+      "id": 4,
+      "x": 20,
+      "y": 80,
+      "demand": 1,
+      "ready_time": 50,
+      "due_time": 240,
+      "service_time": 0
+    },
+    {
+      "id": 5,
+      "x": 20,
+      "y": 85,
+      "demand": 1,
+      "ready_time": 60,
+      "due_time": 250,
+      "service_time": 0
+    },
+    {
+      "id": 6,
+      "x": 18,
+      "y": 75,
+      "demand": 1,
+      "ready_time": 60,
+      "due_time": 250,
+      "service_time": 0
+    },
+    {
+      "id": 7,
+      "x": 15,
+      "y": 75,
+      "demand": 1,
+      "ready_time": 70,
+      "due_time": 260,
+      "service_time": 0
+    },
+    {
+      "id": 8,
+      "x": 15,
+      "y": 80,
+      "demand": 1,
+      "ready_time": 70,
+      "due_time": 260,
+      "service_time": 0
+    },
+    {
+      "id": 9,
+      "x": -70,
+      "y": 35,
+      "demand": 1,
+      "ready_time": 125,
+      "due_time": 240,
+      "service_time": 0
+    },
+    {
+      "id": 10,
+      "x": -65,
+      "y": 40,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "activation_cost": 5
+    },
+    {
+      "id": 11,
+      "x": -72,
+      "y": 40,
+      "demand": 1,
+      "ready_time": 125,
+      "due_time": 240,
+      "service_time": 0
+    },
+    {
+      "id": 12,
+      "x": -75,
+      "y": 45,
+      "demand": 1,
+      "ready_time": 130,
+      "due_time": 245,
+      "service_time": 0
+    },
+    {
+      "id": 13,
+      "x": 30,
+      "y": 78,
+      "demand": 1,
+      "ready_time": 120,
+      "due_time": 280,
+      "service_time": 0
+    },
+    {
+      "id": 14,
+      "x": -80,
+      "y": 38,
+      "demand": 1,
+      "ready_time": 140,
+      "due_time": 255,
+      "service_time": 0
+    },
+    {
+      "id": 15,
+      "x": 35,
+      "y": -72,
+      "demand": 1,
+      "ready_time": 135,
+      "due_time": 250,
+      "service_time": 0
+    },
+    {
+      "id": 16,
+      "x": 40,
+      "y": -78,
+      "demand": 1,
+      "ready_time": 140,
+      "due_time": 255,
+      "service_time": 0
+    },
+    {
+      "id": 17,
+      "x": 45,
+      "y": -72,
+      "demand": 1,
+      "ready_time": 145,
+      "due_time": 260,
+      "service_time": 0
+    },
+    {
+      "id": 18,
+      "x": 38,
+      "y": -82,
+      "demand": 1,
+      "ready_time": 150,
+      "due_time": 265,
+      "service_time": 0
+    },
+    {
+      "id": 19,
+      "x": 48,
+      "y": -80,
+      "demand": 1,
+      "ready_time": 155,
+      "due_time": 270,
+      "service_time": 0
+    },
+    {
+      "id": 20,
+      "x": 42,
+      "y": 182,
+      "demand": 1,
+      "ready_time": 145,
+      "due_time": 260,
+      "service_time": 0
+    },
+    {
+      "id": 21,
+      "x": 48,
+      "y": 185,
+      "demand": 1,
+      "ready_time": 150,
+      "due_time": 265,
+      "service_time": 0
+    },
+    {
+      "id": 22,
+      "x": 40,
+      "y": -65,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "activation_cost": 5
+    },
+    {
+      "id": 23,
+      "x": 45,
+      "y": 190,
+      "demand": 1,
+      "ready_time": 155,
+      "due_time": 270,
+      "service_time": 0
+    },
+    {
+      "id": 24,
+      "x": 52,
+      "y": 180,
+      "demand": 1,
+      "ready_time": 160,
+      "due_time": 275,
+      "service_time": 0
+    },
+    {
+      "id": 25,
+      "x": 35,
+      "y": 185,
+      "demand": 1,
+      "ready_time": 165,
+      "due_time": 280,
+      "service_time": 0
+    },
+    {
+      "id": 26,
+      "x": 180,
+      "y": 30,
+      "demand": 1,
+      "ready_time": 150,
+      "due_time": 270,
+      "service_time": 0
+    },
+    {
+      "id": 27,
+      "x": 185,
+      "y": 35,
+      "demand": 1,
+      "ready_time": 150,
+      "due_time": 270,
+      "service_time": 0
+    },
+    {
+      "id": 28,
+      "x": 178,
+      "y": 38,
+      "demand": 1,
+      "ready_time": 155,
+      "due_time": 275,
+      "service_time": 0
+    },
+    {
+      "id": 29,
+      "x": 190,
+      "y": 32,
+      "demand": 1,
+      "ready_time": 160,
+      "due_time": 280,
+      "service_time": 0
+    },
+    {
+      "id": 30,
+      "x": 182,
+      "y": 42,
+      "demand": 1,
+      "ready_time": 165,
+      "due_time": 285,
+      "service_time": 0
+    },
+    {
+      "id": 31,
+      "x": 58,
+      "y": 75,
+      "demand": 1,
+      "ready_time": 80,
+      "due_time": 270,
+      "service_time": 0
+    },
+    {
+      "id": 32,
+      "x": 62,
+      "y": 72,
+      "demand": 1,
+      "ready_time": 85,
+      "due_time": 275,
+      "service_time": 0
+    },
+    {
+      "id": 33,
+      "x": 65,
+      "y": 80,
+      "demand": 1,
+      "ready_time": 90,
+      "due_time": 280,
+      "service_time": 0
+    },
+    {
+      "id": 34,
+      "x": 55,
+      "y": 82,
+      "demand": 1,
+      "ready_time": 95,
+      "due_time": 285,
+      "service_time": 0
+    },
+    {
+      "id": 41,
+      "x": 45,
+      "y": 170,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "activation_cost": 5
+    },
+    {
+      "id": 50,
+      "x": 172,
+      "y": 35,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "activation_cost": 5
+    },
+    {
+      "id": 101,
+      "x": 40,
+      "y": 50,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 102,
+      "x": 40,
+      "y": 50,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 103,
+      "x": -63,
+      "y": 42,
+      "demand": 0,
+      "ready_time": 115,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 104,
+      "x": -85,
+      "y": 42,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 105,
+      "x": 42,
+      "y": -63,
+      "demand": 0,
+      "ready_time": 125,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 106,
+      "x": 50,
+      "y": -82,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 107,
+      "x": 40,
+      "y": 50,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 108,
+      "x": 40,
+      "y": 50,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 109,
+      "x": 174,
+      "y": 36,
+      "demand": 0,
+      "ready_time": 145,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 110,
+      "x": 195,
+      "y": 36,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 111,
+      "x": 40,
+      "y": 50,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 112,
+      "x": 40,
+      "y": 50,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 113,
+      "x": 40,
+      "y": 50,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 114,
+      "x": 40,
+      "y": 50,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 115,
+      "x": 44,
+      "y": 172,
+      "demand": 0,
+      "ready_time": 130,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 116,
+      "x": 60,
+      "y": 185,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 800,
+      "service_time": 0,
+      "is_driver_node": true
+    }
+  ],
+  "occasional_depots": [10, 22, 41, 50],
+  "occasional_drivers": [
+    {
+      "id": "COD_1",
+      "type": "COD",
+      "start_node": 101,
+      "end_node": 102,
+      "capacity": 10,
+      "max_detour_ratio": 3,
+      "compensation_rate": 0.7
+    },
+    {
+      "id": "COD_2",
+      "type": "COD",
+      "start_node": 107,
+      "end_node": 108,
+      "capacity": 10,
+      "max_detour_ratio": 3,
+      "compensation_rate": 0.7
+    },
+    {
+      "id": "COD_3",
+      "type": "COD",
+      "start_node": 111,
+      "end_node": 112,
+      "capacity": 10,
+      "max_detour_ratio": 3,
+      "compensation_rate": 0.7
+    },
+    {
+      "id": "COD_4",
+      "type": "COD",
+      "start_node": 113,
+      "end_node": 114,
+      "capacity": 10,
+      "max_detour_ratio": 3,
+      "compensation_rate": 0.7
+    },
+    {
+      "id": "NOD_1",
+      "type": "NOD",
+      "start_node": 103,
+      "end_node": 104,
+      "capacity": 5,
+      "max_detour_ratio": 5,
+      "compensation_rate": 0.6
+    },
+    {
+      "id": "NOD_2",
+      "type": "NOD",
+      "start_node": 105,
+      "end_node": 106,
+      "capacity": 5,
+      "max_detour_ratio": 5,
+      "compensation_rate": 0.6
+    },
+    {
+      "id": "NOD_3",
+      "type": "NOD",
+      "start_node": 109,
+      "end_node": 110,
+      "capacity": 5,
+      "max_detour_ratio": 5,
+      "compensation_rate": 0.6
+    },
+    {
+      "id": "NOD_4",
+      "type": "NOD",
+      "start_node": 115,
+      "end_node": 116,
+      "capacity": 5,
+      "max_detour_ratio": 5,
+      "compensation_rate": 0.6
+    }
+  ]
+}

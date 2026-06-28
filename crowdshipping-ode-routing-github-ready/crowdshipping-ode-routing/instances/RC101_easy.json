@@ -1,0 +1,180 @@
+{
+  "vehicle": {
+    "number": 3,
+    "capacity": 9
+  },
+  "ode_activation_cost": 5.0,
+  "customers": [
+    {
+      "id": 0,
+      "x": 40,
+      "y": 50,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 500,
+      "service_time": 0
+    },
+    {
+      "id": 1,
+      "x": 25,
+      "y": 85,
+      "demand": 1,
+      "ready_time": 150,
+      "due_time": 190,
+      "service_time": 10
+    },
+    {
+      "id": 2,
+      "x": 22,
+      "y": 75,
+      "demand": 1,
+      "ready_time": 10,
+      "due_time": 60,
+      "service_time": 10
+    },
+    {
+      "id": 3,
+      "x": 22,
+      "y": 85,
+      "demand": 1,
+      "ready_time": 100,
+      "due_time": 140,
+      "service_time": 10
+    },
+    {
+      "id": 4,
+      "x": 20,
+      "y": 80,
+      "demand": 1,
+      "ready_time": 150,
+      "due_time": 200,
+      "service_time": 10
+    },
+    {
+      "id": 5,
+      "x": 10,
+      "y": 10,
+      "demand": 1,
+      "ready_time": 20,
+      "due_time": 200,
+      "service_time": 10
+    },
+    {
+      "id": 6,
+      "x": 18,
+      "y": 75,
+      "demand": 1,
+      "ready_time": 80,
+      "due_time": 120,
+      "service_time": 10
+    },
+    {
+      "id": 7,
+      "x": 15,
+      "y": 75,
+      "demand": 1,
+      "ready_time": 70,
+      "due_time": 110,
+      "service_time": 10
+    },
+    {
+      "id": 8,
+      "x": 200,
+      "y": 10,
+      "demand": 1,
+      "ready_time": 160,
+      "due_time": 220,
+      "service_time": 10
+    },
+    {
+      "id": 9,
+      "x": 72,
+      "y": 15,
+      "demand": 1,
+      "ready_time": 65,
+      "due_time": 120,
+      "service_time": 10
+    },
+    {
+      "id": 10,
+      "x": 15,
+      "y": 40,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 500,
+      "service_time": 5,
+      "activation_cost": 5
+    },
+    {
+      "id": 22,
+      "x": 195,
+      "y": 10,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 500,
+      "service_time": 5,
+      "activation_cost": 5
+    },
+    {
+      "id": 41,
+      "x": 197,
+      "y": 12,
+      "demand": 0,
+      "ready_time": 155,
+      "due_time": 500,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 50,
+      "x": 210,
+      "y": 12,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 500,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 60,
+      "x": 40,
+      "y": 50,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 500,
+      "service_time": 0,
+      "is_driver_node": true
+    },
+    {
+      "id": 61,
+      "x": 40,
+      "y": 50,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 500,
+      "service_time": 0,
+      "is_driver_node": true
+    }
+  ],
+  "occasional_depots": [10, 22],
+  "occasional_drivers": [
+    {
+      "id": "COD_1",
+      "type": "COD",
+      "start_node": 60,
+      "end_node": 61,
+      "capacity": 10,
+      "max_detour_ratio": 3,
+      "compensation_rate": 0.7
+    },
+    {
+      "id": "NOD_1",
+      "type": "NOD",
+      "start_node": 41,
+      "end_node": 50,
+      "capacity": 5,
+      "max_detour_ratio": 5,
+      "compensation_rate": 0.6
+    }
+  ]
+}
